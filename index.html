@@ -1,139 +1,59 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Federal Bureau | FBI</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Federal Bureau | نظام الإدارة الفدرالية</title>
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#080d16;
- color:#fff;
-}
-header{
- background:#101a2b;
- padding:22px;
- text-align:center;
- border-bottom:2px solid #b99b52;
-}
-.logo{font-size:28px;font-weight:bold;color:#d8bd78}
-nav{
- display:flex;justify-content:center;gap:12px;
- flex-wrap:wrap;padding:18px;background:#0c1422;
-}
-nav a{color:white;text-decoration:none;padding:10px 16px}
-nav a:hover{color:#d8bd78}
-.hero{
- min-height:390px;display:flex;flex-direction:column;
- justify-content:center;align-items:center;text-align:center;
- padding:30px;
- background:linear-gradient(135deg,#101e34,#080d16);
-}
-.hero h1{font-size:42px;color:#d8bd78}
-.hero p{color:#b9c2d0;font-size:18px}
-button{
- background:#b99b52;color:#101010;border:0;
- padding:13px 25px;border-radius:5px;
- font-weight:bold;cursor:pointer;
-}
-section{padding:35px 8%;text-align:center}
-h2{color:#d8bd78}
-.cards{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
- gap:18px;margin-top:25px;
-}
-.card{
- background:#111c2e;padding:25px;border:1px solid #29364a;
- border-radius:10px;
-}
-.card h3{color:#d8bd78}
-form{max-width:500px;margin:20px auto;display:grid;gap:12px}
-input,select,textarea{
- width:100%;padding:13px;background:#101a2b;
- border:1px solid #39465a;color:white;border-radius:5px;
-}
-footer{background:#101a2b;padding:22px;text-align:center;color:#9ca9ba}
+:root{--bg:#080d16;--panel:#111c2e;--line:#29364a;--gold:#d8bd78;--muted:#aeb9c9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+header{background:#101a2b;border-bottom:2px solid #b99b52;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-size:23px;color:var(--gold);font-weight:bold}nav{display:flex;gap:12px;flex-wrap:wrap}a{color:var(--gold);text-decoration:none}nav a{color:#fff;padding:7px 10px}
+.hero{text-align:center;padding:75px 20px;background:radial-gradient(ellipse at top,#1a2c49,#080d16 70%)}h1,h2,h3{color:var(--gold)}h1{font-size:clamp(27px,5vw,45px)}.sub{color:var(--muted)}
+section{padding:34px 7%;max-width:1200px;margin:auto}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px}.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}.card{text-align:center}
+button{background:var(--gold);color:#101010;border:0;border-radius:7px;padding:11px 18px;font-weight:bold;cursor:pointer}button.secondary{background:#25344b;color:#fff;border:1px solid #45546b}button.danger{background:#8d3030;color:white}
+input,select,textarea{width:100%;padding:12px;background:#0b1422;border:1px solid #39465a;color:white;border-radius:7px;font:inherit}form{display:grid;gap:12px;max-width:650px;margin:18px auto}.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.hidden{display:none!important}.muted{color:var(--muted)}.msg{padding:10px;border-radius:7px;margin:12px 0;background:#18263b}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}table{width:100%;border-collapse:collapse;min-width:600px}th,td{padding:10px;border-bottom:1px solid var(--line);text-align:right}th{color:var(--gold)}.tablewrap{overflow:auto}.pill{display:inline-block;padding:3px 9px;border:1px solid #52627a;border-radius:30px;font-size:12px}
+footer{text-align:center;background:#101a2b;padding:25px;color:var(--muted);margin-top:30px}
 </style>
 </head>
 <body>
-
-<header>
- <div class="logo">🦅 FEDERAL BUREAU</div>
- <p>FEDERAL INVESTIGATION & SECURITY</p>
-</header>
-
-<nav>
- <a href="#home">الرئيسية</a>
- <a href="#sectors">القطاعات</a>
- <a href="#ranks">الرتب</a>
- <a href="#apply">التقديم</a>
-</nav>
-
-<div class="hero" id="home">
- <h1>FEDERAL BUREAU OF INVESTIGATION</h1>
- <p>النظام الفدرالي الموحد - عالم المحاكاة RP</p>
- <button onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">
- تقديم طلب انضمام
- </button>
-</div>
-
-<section id="sectors">
- <h2>القطاعات الفدرالية</h2>
- <div class="cards">
-  <div class="card"><h3>FBI</h3><p>مكتب التحقيقات الفدرالي</p></div>
-  <div class="card"><h3>CIA</h3><p>وكالة الاستخبارات المركزية</p></div>
-  <div class="card"><h3>CIA DO</h3><p>العمليات الاستخباراتية</p></div>
-  <div class="card"><h3>CID</h3><p>التحقيقات الجنائية</p></div>
-  <div class="card"><h3>IAA</h3><p>وكالة الشؤون الداخلية</p></div>
-  <div class="card"><h3>FEDERAL COMMAND</h3><p>القيادة الفدرالية</p></div>
- </div>
-</section>
-
-<section id="ranks">
- <h2>الرتب الفدرالية</h2>
- <div class="cards">
-  <div class="card">رئيس المكتب</div>
-  <div class="card">نائب رئيس المكتب</div>
-  <div class="card">مستشار فدرالي</div>
-  <div class="card">مدير قطاع</div>
-  <div class="card">ضابط</div>
-  <div class="card">فرد</div>
- </div>
-</section>
-
-<section id="apply">
- <h2>طلب الانضمام</h2>
- <form id="application">
-  <input id="name" placeholder="الاسم داخل المدينة" required>
-  <input id="discord" placeholder="معرف Discord" required>
-  <select id="sector" required>
-   <option value="">اختر القطاع</option>
-   <option>FBI</option>
-   <option>CIA</option>
-   <option>CIA DO</option>
-   <option>CID</option>
-   <option>IAA</option>
-  </select>
-  <textarea id="reason" placeholder="لماذا ترغب بالانضمام؟" required></textarea>
-  <button type="submit">إرسال الطلب</button>
- </form>
- <p id="message"></p>
-</section>
-
-<footer>
- FEDERAL BUREAU © 2027<br>
- FiveM Roleplay - Unofficial Project
-</footer>
-
+<header><div class="logo">🦅 FEDERAL BUREAU</div><nav><a href="#home">الرئيسية</a><a href="#sectors">القطاعات</a><a href="#apply">التقديم</a><a href="#account">الدخول</a><a href="#dashboard">لوحة الإدارة</a></nav></header>
+<div class="hero" id="home"><h1>FEDERAL BUREAU</h1><p class="sub">النظام الفدرالي الموحد لإدارة قطاعات FiveM Roleplay</p><a href="#apply"><button>تقديم طلب انضمام</button></a></div>
+<section id="sectors"><h2>القطاعات الفدرالية</h2><div class="cards">
+<div class="card"><h3>FBI</h3>مكتب التحقيقات الفدرالي</div><div class="card"><h3>CIA</h3>وكالة الاستخبارات المركزية</div><div class="card"><h3>CIA DO</h3>إدارة العمليات الاستخباراتية</div><div class="card"><h3>CID</h3>قسم التحقيقات الجنائية</div><div class="card"><h3>IAA</h3>وكالة الشؤون الداخلية</div><div class="card"><h3>FEDERAL COMMAND</h3>القيادة الفدرالية</div></div></section>
+<section id="apply"><div class="panel"><h2>طلب الانضمام</h2><p class="muted">املأ البيانات وسيتم حفظ الطلب في قاعدة البيانات.</p>
+<form id="application"><input id="appName" placeholder="الاسم داخل المدينة" required maxlength="80"><input id="discord" placeholder="معرف Discord" required maxlength="80"><select id="sector" required><option value="">اختر القطاع</option><option>FBI</option><option>CIA</option><option>CIA DO</option><option>CID</option><option>IAA</option><option>FEDERAL COMMAND</option></select><textarea id="reason" placeholder="لماذا ترغب بالانضمام؟" rows="4" required maxlength="1500"></textarea><button type="submit">إرسال الطلب</button></form><div id="appMsg" class="msg hidden"></div></div></section>
+<section id="account"><div class="panel"><h2>دخول الإدارة</h2><p class="muted">سجّل حساباً أو ادخل بحسابك. صلاحية الإدارة تُمنح من مالك النظام فقط.</p>
+<form id="authForm"><input id="email" type="email" placeholder="البريد الإلكتروني" required><input id="password" type="password" placeholder="كلمة المرور (8 أحرف على الأقل)" minlength="8" required><div class="row"><button type="submit">تسجيل الدخول</button><button type="button" class="secondary" id="signup">إنشاء حساب</button></div></form><div id="authMsg" class="msg hidden"></div><div id="session" class="hidden"><span id="who"></span> <button class="secondary" id="logout">تسجيل الخروج</button></div></div></section>
+<section id="dashboard" class="hidden"><div class="panel"><h2>لوحة التحكم الفدرالية</h2><p id="adminState" class="muted"></p><div class="tabs"><button data-tab="apps">طلبات الانضمام</button><button data-tab="members">الأعضاء</button><button data-tab="announcements">التعاميم</button><button data-tab="reports">التقارير</button><button data-tab="discipline">الإجراءات</button></div><div id="dashContent"></div></div></section>
+<footer>FEDERAL BUREAU © 2027 · مشروع محاكاة FiveM RP غير رسمي ولا يتبع أي جهة حكومية حقيقية.</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-document.getElementById("application").addEventListener("submit",function(e){
- e.preventDefault();
- document.getElementById("message").textContent=
- "تم تجهيز طلبك محلياً. إرسال الطلبات وحفظها يحتاج ربط قاعدة بيانات.";
-});
-</script>
-</body>
-</html>
+const SUPABASE_URL='https://arjllvjnmbburqwhzbhg.supabase.co';
+const SUPABASE_KEY='sb_publishable_QEDiRqsYJ7AGxvOwTE830w_tunMVFaS';
+const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+const $=id=>document.getElementById(id);
+function message(id,text){$(id).textContent=text;$(id).classList.remove('hidden')}
+$('application').addEventListener('submit',async e=>{e.preventDefault();const {data:{user}}=await db.auth.getUser();const {error}=await db.from('applications').insert({applicant_name:$('appName').value.trim(),discord_id:$('discord').value.trim(),sector_id:$('sector').value,reason:$('reason').value.trim()});if(error){message('appMsg','تعذر إرسال الطلب: '+error.message);return}e.target.reset();message('appMsg','تم استلام طلبك وحفظه بنجاح.');});
+$('authForm').addEventListener('submit',async e=>{e.preventDefault();const {data,error}=await db.auth.signInWithPassword({email:$('email').value,password:$('password').value});if(error){message('authMsg','تعذر الدخول: '+error.message);return}message('authMsg','تم تسجيل الدخول.');await refreshSession();});
+$('signup').onclick=async()=>{if($('password').value.length<8){message('authMsg','اكتب كلمة مرور من 8 أحرف على الأقل.');return}const {data,error}=await db.auth.signUp({email:$('email').value,password:$('password').value,options:{emailRedirectTo:location.origin+location.pathname}});if(error){message('authMsg','تعذر إنشاء الحساب: '+error.message);return}message('authMsg',data.session?'تم إنشاء الحساب وتسجيل الدخول.':'تم إنشاء الحساب. تحقق من بريدك لتأكيده ثم سجّل الدخول.');if(data.session)await refreshSession();};
+$('logout').onclick=async()=>{await db.auth.signOut();await refreshSession()};
+async function refreshSession(){const {data:{user}}=await db.auth.getUser();$('session').classList.toggle('hidden',!user);$('who').textContent=user?'الحساب: '+user.email:'';if(!user){$('dashboard').classList.add('hidden');return}const {data:profile}=await db.from('profiles').select('is_admin,display_name').eq('id',user.id).maybeSingle();if(profile?.is_admin){$('dashboard').classList.remove('hidden');$('adminState').textContent='مرحباً '+(profile.display_name||user.email)+' — صلاحية مدير النظام';loadTab('apps')}else{$('dashboard').classList.add('hidden');message('authMsg','الحساب مفعل، لكنه لا يملك صلاحية الإدارة حالياً.');}}
+async function loadTab(tab){const root=$('dashContent');root.innerHTML='<p class="muted">جاري تحميل البيانات...</p>';const specs={apps:{table:'applications',cols:'id,applicant_name,discord_id,sector_id,reason,status,created_at',title:'طلبات الانضمام'},members:{table:'profiles',cols:'id,display_name,discord_id,sector_id,rank_name,is_admin,created_at',title:'الأعضاء'},announcements:{table:'announcements',cols:'id,title,body,created_at',title:'التعاميم'},reports:{table:'reports',cols:'id,title,report_type,details,sector_id,created_at',title:'التقارير'},discipline:{table:'disciplinary_records',cols:'id,member_name,action_type,details,created_at',title:'الإجراءات الإدارية'}};const s=specs[tab];const {data,error}=await db.from(s.table).select(s.cols).order('created_at',{ascending:false}).limit(100);if(error){root.textContent='تعذر تحميل البيانات: '+error.message;return}
+if(tab==='announcements'){root.innerHTML='<form id="newAnn"><input id="annTitle" placeholder="عنوان التعميم" required><textarea id="annBody" placeholder="نص التعميم" required></textarea><button>نشر التعميم</button></form>';}
+if(tab==='reports'){root.innerHTML='<form id="newReport"><input id="repTitle" placeholder="عنوان التقرير" required><input id="repType" placeholder="نوع التقرير" value="تقرير"><textarea id="repBody" placeholder="التفاصيل" required></textarea><button>إضافة تقرير</button></form>';}
+if(tab==='discipline'){root.innerHTML='<form id="newDisc"><input id="discName" placeholder="اسم العضو" required><select id="discType"><option>تنبيه</option><option>إنذار</option><option>خصم</option><option>فصل</option><option>ترقية</option></select><textarea id="discDetails" placeholder="التفاصيل" required></textarea><button>حفظ الإجراء</button></form>';}
+if(tab==='apps')root.innerHTML='<h3>طلبات الانضمام</h3>';
+if(tab==='members')root.innerHTML='<h3>الأعضاء المسجلون</h3>';
+root.innerHTML+='<div class="tablewrap"><table><thead><tr><th>البيانات</th><th>الحالة / التفاصيل</th><th>إجراء</th></tr></thead><tbody>'+((data||[]).map(x=>{let a=tab==='apps'?x.applicant_name+' · '+x.discord_id+' · '+x.sector_id:tab==='members'?(x.display_name||'—')+' · '+(x.discord_id||'')+' · '+(x.sector_id||''):tab==='announcements'?x.title:tab==='reports'?x.title+' · '+x.report_type:x.member_name+' · '+x.action_type;let b=tab==='apps'?x.reason+' ('+x.status+')':tab==='members'?'الرتبة: '+(x.rank_name||'مستجد')+(x.is_admin?' · مدير':''):tab==='announcements'?x.body:tab==='reports'?x.details:x.details;let action=tab==='apps'?'<button data-accept="'+x.id+'">قبول</button> <button class="danger" data-reject="'+x.id+'">رفض</button>':tab==='members'?'<button class="secondary" data-promote="'+x.id+'">تعديل الرتبة</button>':'';return '<tr><td>'+esc(a)+'</td><td>'+esc(b)+'</td><td>'+action+'</td></tr>'}).join(''))+'</tbody></table></div>';
+if(tab==='announcements')$('newAnn').onsubmit=async e=>{e.preventDefault();const {data:{user}}=await db.auth.getUser();const {error}=await db.from('announcements').insert({title:$('annTitle').value,body:$('annBody').value,created_by:user.id});if(error)alert(error.message);else loadTab(tab)};
+if(tab==='reports')$('newReport').onsubmit=async e=>{e.preventDefault();const {data:{user}}=await db.auth.getUser();const {error}=await db.from('reports').insert({title:$('repTitle').value,report_type:$('repType').value,details:$('repBody').value,created_by:user.id});if(error)alert(error.message);else loadTab(tab)};
+if(tab==='discipline')$('newDisc').onsubmit=async e=>{e.preventDefault();const {data:{user}}=await db.auth.getUser();const {error}=await db.from('disciplinary_records').insert({member_name:$('discName').value,action_type:$('discType').value,details:$('discDetails').value,created_by:user.id});if(error)alert(error.message);else loadTab(tab)};
+root.querySelectorAll('[data-accept]').forEach(b=>b.onclick=()=>updateApp(b.dataset.accept,'مقبول'));
+root.querySelectorAll('[data-reject]').forEach(b=>b.onclick=()=>updateApp(b.dataset.reject,'مرفوض'));
+root.querySelectorAll('[data-promote]').forEach(b=>b.onclick=async()=>{const rank=prompt('اكتب الرتبة الجديدة:');if(!rank)return;const {error}=await db.from('profiles').update({rank_name:rank}).eq('id',b.dataset.promote);if(error)alert(error.message);else loadTab(tab)});
+}
+async function updateApp(id,status){const {error}=await db.from('applications').update({status}).eq('id',id);if(error)alert(error.message);else loadTab('apps')}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>loadTab(b.dataset.tab));
+db.auth.onAuthStateChange(()=>setTimeout(refreshSession,0));refreshSession();
+</script></body></html>
